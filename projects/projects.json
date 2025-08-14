@@ -15,8 +15,8 @@
     "image": "online.jpeg",
     "category": "mern",
     "links": {
-      "view": "https://online-compiler-4pw5.onrender.com",
-      "code": "https://github.com/suraj1279/online-compiler"
+      "view": "https://code-compiler-61c9.onrender.com/",
+      "code": "https://github.com/suraj1279/Code-Compiler"
     }
   },
   {
@@ -27,6 +27,36 @@
     "links": {
       "view": "https://reactjsprojects.herokuapp.com/",
       "code": "https://github.com/jigar-sable/React-Projects"
+    }
+  },
+  {
+    "name": "Food Website",
+    "desc": "Basic food website landing page built using HTML, CSS, Javascript, Bootstrap, Node js, Express js, Mongodb.",
+    "image": "foodicious.png",
+    "category": "mern",
+    "links": {
+      "view": "https://github.com/suraj1279/restaurant-website",
+      "code": "https://github.com/suraj1279/restaurant-website"
+    }
+  },
+  {
+    "name": "Digi-Dreamers",
+    "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
+    "image": "digi.png",
+    "category": "basicweb",
+    "links": {
+      "view": "https://digi-dreamers.onrender.com/",
+      "code": "https://github.com/suraj1279/Digi-Dreamers"
+    }
+  },
+  {
+    "name": "ChatApp website",
+    "desc": "Simple chat app website built using HTML, CSS, JavaScript, Node js, Express js",
+    "image": "chatapp.jpeg",
+    "category": "basicweb",
+    "links": {
+      "view": "https://chatapp-4r13.onrender.com/",
+      "code": "https://github.com/suraj1279/chatApp"
     }
   },
   {
@@ -60,16 +90,6 @@
     }
   },
   {
-    "name": "ChatApp website",
-    "desc": "Simple chat app website built using HTML, CSS, JavaScript, Node js, Express js",
-    "image": "chatapp.jpeg",
-    "category": "basicweb",
-    "links": {
-      "view": "https://github.com/suraj1279/chatApp",
-      "code": "https://github.com/suraj1279/chatApp"
-    }
-  },
-  {
     "name": "Chat bot",
     "desc": "Simple chat bot website is used to clear your doubt that is build using HTML, CSS, Javascript",
     "image": "chat_bot.jpeg",
@@ -90,16 +110,6 @@
     }
   },
   {
-    "name": "Food Website",
-    "desc": "Basic food website landing page built using HTML, CSS, Javascript, Bootstrap, Node js, Express js, Mongodb.",
-    "image": "foodicious.png",
-    "category": "mern",
-    "links": {
-      "view": "https://github.com/suraj1279/restaurant-website",
-      "code": "https://github.com/suraj1279/restaurant-website"
-    }
-  },
-  {
     "name": "WebChat Website",
     "desc": "It's a web based chat app made using popular javaScript library Socket IO. Allows multiple users to connect.",
     "image": "webchat.png",
@@ -110,22 +120,11 @@
     }
   },
   {
-    "name": "Digi-Dreamers",
-    "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
-    "image": "digi.png",
-    "category": "basicweb",
-    "links": {
-      "view": "https://github.com/suraj1279/Digi-Dreamers",
-      "code": "https://github.com/suraj1279/Digi-Dreamers"
-    }
-  },
-  {
     "name": "Student Management",
     "desc": "This website is build using java,sql.",
     "image": "collage_management.jpeg",
     "category": "java",
     "links": {
-      "view": "https://github.com/suraj1279/student-management-system",
       "code": "https://github.com/suraj1279/student-management-system"
     }
   }
