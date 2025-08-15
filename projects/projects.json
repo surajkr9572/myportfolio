@@ -20,16 +20,6 @@
     }
   },
   {
-    "name": "Jock Extension",
-    "desc": "This Extension are integrate with chorme browser.This is built using html,css,javascript",
-    "image": "download.jpeg",
-    "category": "basicweb",
-    "links": {
-      "view": "https://reactjsprojects.herokuapp.com/",
-      "code": "https://github.com/jigar-sable/React-Projects"
-    }
-  },
-  {
     "name": "Food Website",
     "desc": "Basic food website landing page built using HTML, CSS, Javascript, Bootstrap, Node js, Express js, Mongodb.",
     "image": "foodicious.png",
@@ -40,13 +30,13 @@
     }
   },
   {
-    "name": "Digi-Dreamers",
-    "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
-    "image": "digi.png",
+    "name": "Jock Extension",
+    "desc": "This Extension are integrate with chorme browser.This is built using html,css,javascript",
+    "image": "download.jpeg",
     "category": "basicweb",
     "links": {
-      "view": "https://digi-dreamers.onrender.com/",
-      "code": "https://github.com/suraj1279/Digi-Dreamers"
+      "view": "https://reactjsprojects.herokuapp.com/",
+      "code": "https://github.com/jigar-sable/React-Projects"
     }
   },
   {
@@ -109,6 +99,7 @@
       "code": "https://github.com/suraj1279/todo"
     }
   },
+
   {
     "name": "WebChat Website",
     "desc": "It's a web based chat app made using popular javaScript library Socket IO. Allows multiple users to connect.",
@@ -117,6 +108,16 @@
     "links": {
       "view": "https://github.com/suraj1279/chat",
       "code": "https://github.com/suraj1279/chat"
+    }
+  },
+  {
+    "name": "Digi-Dreamers",
+    "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
+    "image": "digi.png",
+    "category": "basicweb",
+    "links": {
+      "view": "https://digi-dreamers.onrender.com/",
+      "code": "https://github.com/suraj1279/Digi-Dreamers"
     }
   },
   {
