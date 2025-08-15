@@ -17,6 +17,7 @@
     "links": {
       "view": "https://code-compiler-61c9.onrender.com/",
       "code": "https://github.com/suraj1279/Code-Compiler"
+<<<<<<< HEAD
     }
   },
   {
@@ -27,6 +28,8 @@
     "links": {
       "view": "https://github.com/suraj1279/restaurant-website",
       "code": "https://github.com/suraj1279/restaurant-website"
+=======
+>>>>>>> bd36b146888712a7c66e144b84ea9692031420d7
     }
   },
   {
@@ -40,6 +43,29 @@
     }
   },
   {
+<<<<<<< HEAD
+=======
+    "name": "Food Website",
+    "desc": "Basic food website landing page built using HTML, CSS, Javascript, Bootstrap, Node js, Express js, Mongodb.",
+    "image": "foodicious.png",
+    "category": "mern",
+    "links": {
+      "view": "https://github.com/suraj1279/restaurant-website",
+      "code": "https://github.com/suraj1279/restaurant-website"
+    }
+  },
+  {
+    "name": "Digi-Dreamers",
+    "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
+    "image": "digi.png",
+    "category": "basicweb",
+    "links": {
+      "view": "https://digi-dreamers.onrender.com/",
+      "code": "https://github.com/suraj1279/Digi-Dreamers"
+    }
+  },
+  {
+>>>>>>> bd36b146888712a7c66e144b84ea9692031420d7
     "name": "ChatApp website",
     "desc": "Simple chat app website built using HTML, CSS, JavaScript, Node js, Express js",
     "image": "chatapp.jpeg",
@@ -99,7 +125,10 @@
       "code": "https://github.com/suraj1279/todo"
     }
   },
+<<<<<<< HEAD
 
+=======
+>>>>>>> bd36b146888712a7c66e144b84ea9692031420d7
   {
     "name": "WebChat Website",
     "desc": "It's a web based chat app made using popular javaScript library Socket IO. Allows multiple users to connect.",
@@ -111,6 +140,7 @@
     }
   },
   {
+<<<<<<< HEAD
     "name": "Digi-Dreamers",
     "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
     "image": "digi.png",
@@ -121,6 +151,8 @@
     }
   },
   {
+=======
+>>>>>>> bd36b146888712a7c66e144b84ea9692031420d7
     "name": "Student Management",
     "desc": "This website is build using java,sql.",
     "image": "collage_management.jpeg",
