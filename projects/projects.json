@@ -20,6 +20,16 @@
     }
   },
   {
+    "name": "Food Website",
+    "desc": "Basic food website landing page built using HTML, CSS, Javascript, Bootstrap, Node js, Express js, Mongodb.",
+    "image": "foodicious.png",
+    "category": "mern",
+    "links": {
+      "view": "https://github.com/suraj1279/restaurant-website",
+      "code": "https://github.com/suraj1279/restaurant-website"
+    }
+  },
+  {
     "name": "Jock Extension",
     "desc": "This Extension are integrate with chorme browser.This is built using html,css,javascript",
     "image": "download.jpeg",
@@ -117,6 +127,16 @@
     "links": {
       "view": "https://github.com/suraj1279/chat",
       "code": "https://github.com/suraj1279/chat"
+    }
+  },
+  {
+    "name": "Digi-Dreamers",
+    "desc": "This website is use to manage the event. build by HTML,CSS, JavaScript",
+    "image": "digi.png",
+    "category": "basicweb",
+    "links": {
+      "view": "https://digi-dreamers.onrender.com/",
+      "code": "https://github.com/suraj1279/Digi-Dreamers"
     }
   },
   {
