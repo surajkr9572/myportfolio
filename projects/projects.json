@@ -20,13 +20,22 @@
     }
   },
   {
+    "name": "Face detection",
+    "desc": "Face Detection Web App is an online application that detects and recognizes human faces in real time through the browser.",
+    "image": "faceapp.png",
+    "category": "basicweb",
+    "links": {
+      "view": "https://faceapp-1-jgr5.onrender.com",
+      "code": "https://github.com/surajkr9572/faceapp"
+    }
+  },
+  {
     "name": "Food Website",
     "desc": "Basic food website landing page built using HTML, CSS, Javascript, Bootstrap, Node js, Express js, Mongodb.",
     "image": "foodicious.png",
     "category": "mern",
     "links": {
-      "view": "https://github.com/suraj1279/restaurant-website",
-      "code": "https://github.com/suraj1279/restaurant-website"
+      "code": "https://github.com/surajkr9572/Food_web"
     }
   },
   {
